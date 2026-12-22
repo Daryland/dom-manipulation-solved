@@ -43,3 +43,11 @@ restore those file's initial state with ```git restore <fileName>``` command.
 - Make sure your code works as shown in the INTRO video
 - Commit and push the changes to your repository (the one you have created on step 2 of GETTING STARTED).
 - Submit the txt file with a repo link on the exercise page in Devslopes course.
+
+---
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
